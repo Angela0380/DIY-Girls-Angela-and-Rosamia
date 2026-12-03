@@ -546,7 +546,7 @@ button {
     color: #fff;                /* White button text. */
     border: none;               /* Removes the browser's default gray border. */
     border-radius: 999px;       /* Pill shape. */
-    font-family: 'Nunito', sans-serif; /* Button font. */
+    font-family: 'fantasy', cursive; /* Button font. */
     font-size: 1rem;            /* Button text size. */
     font-weight: 800;           /* Extra bold. */
     letter-spacing: 0.4px;      /* A little extra space between letters. */
